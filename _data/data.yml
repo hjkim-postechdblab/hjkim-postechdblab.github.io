@@ -8,11 +8,12 @@ sidebar:
 
     # Profile information
     name: Hyeonji Kim
-    tagline: AI Engineer (Manager), AI Innovation Center, Meritz Fire & Marine Insurance
+    tagline: Senior Engineer, AX Implementation Group, Samsung SDS
     avatar: profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
     # Sidebar links
-    email: xiahholic5@gmail.com
+    email: hjkim@dblab.postech.ac.kr
+    email2: xiahholic5@gmail.com
     cv: Hyeonji_Kim_CV_2026.pdf # PDF placed in the repository root
 #    phone: 054-xxx-xxxx
 #    website: blog.webjeda.com #do not add http://
@@ -92,8 +93,12 @@ education:
 experiences:
     title: Appointments
     positions:
+    - role: Senior Engineer
+      time: 2026.12 - present
+      company: AX Implementation Group, Samsung SDS
+
     - role: AI Engineer (Manager)
-      time: 2026.2 - present
+      time: 2026.2 - 2026.11
       company: AI Innovation Center, Meritz Fire & Marine Insurance
       details: Research and development of LLM-based agent systems for insurance sales and claims support.
 
@@ -108,7 +113,7 @@ experiences:
 
 industry:
     title: Industry Experience — Meritz Fire & Marine Insurance
-    period: 2026.2 - present
+    period: 2026.2 - 2026.11
     items:
       - title: "MeAI: AI Sales Assistant for Insurance Planners"
         role: AI Engineer, AI Innovation Center
@@ -261,5 +266,5 @@ skills:
         level: 60%
 
 footer: >
-    &copy; 2026 Hyeonji Kim &middot; Last updated August 2026 &middot;
+    &copy; 2026 Hyeonji Kim &middot; Last updated December 2026 &middot;
     Theme designed by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
